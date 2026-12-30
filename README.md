@@ -1,6 +1,6 @@
 # InterviewIQ
 
-**[Open the live demo](https://prepwise-yatesh03.vercel.app/)** · [Create an account](https://prepwise-yatesh03.vercel.app/register)
+**[Open the live demo](https://interviewiq-yatesh03.vercel.app/)** · [Create an account](https://interviewiq-yatesh03.vercel.app/register)
 
 InterviewIQ turns a job description and your experience into a seven-day interview plan with practice questions, a match score, and skills to review.
 
@@ -69,10 +69,10 @@ AI Integration
 📦 Installation
 
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/prepwise.git
+git clone https://github.com/Yatesh03/InterviewIQ.git
 
 # Navigate to project
-cd prepwise
+cd InterviewIQ
 
 # Install dependencies (frontend)
 cd Frontend
@@ -96,7 +96,7 @@ GOOGLE_GENAI_API_KEY=your_api_key_here
 
 📁 Project Structure
 
-prepwise/
+InterviewIQ/
   Backend/
   Frontend/
   README.md
